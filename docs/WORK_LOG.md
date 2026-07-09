@@ -4,6 +4,29 @@ This file records concise handoff notes for meaningful project work. Keep entrie
 
 ## 2026-07-09
 
+### Initialized Git repository and pushed to GitHub
+
+Changed:
+
+- Initialized the local Git repository on `main`.
+- Added `.gitignore` to exclude dependencies, build outputs, logs, tsbuildinfo files, and local env files.
+- Added GitHub remote `origin` at `https://github.com/RealChestnut/TUNNEL4PC_BIM_1.git`.
+- Created and pushed the initial project commit.
+
+Preserved:
+
+- No source code behavior changes.
+- No domain model, schedule, station, segment, member, process, or viewer behavior changes.
+- Generated folders/files such as `node_modules/`, `dist/`, logs, and tsbuildinfo files were not committed.
+
+Verified:
+
+- `git push -u origin main` succeeded.
+
+Cautions:
+
+- Git emitted normal Windows LF-to-CRLF working-copy warnings during staging.
+
 ### Audited AGENTS entry-point workflow
 
 Changed:
